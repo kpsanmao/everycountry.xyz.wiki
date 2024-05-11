@@ -2,3 +2,6 @@ Hello, I'm the webmaster of [everycountry](https://everycountry.xyz). everycount
 
 ## 2024-5-10
 Add neighbouring countries properties.
+
+## 2024-5-11
+Add Palestine. [UN member nations vote overwhelmingly to back Palestinian membership bid](https://www.cnn.com/2024/05/10/middleeast/unga-palestinian-membership-resolution-intl/index.html)
